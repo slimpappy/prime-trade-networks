@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Trade Networks</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.header {
+  background: #0b3d91;
+  color: white;
+  padding: 24px 20px;
+  border-radius: 0 0 25px 25px;
+}
+
+.header h1 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.header p {
+  opacity: .85;
+}
+
+.balance {
+  background: white;
+  margin: -10px 20px 20px;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.balance small {
+  color: #777;
+}
+
+.balance h2 {
+  margin-top: 8px;
+  font-size: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding: 0 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px 12px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,.06);
+  cursor: pointer;
+}
+
+.card .icon {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.card h3 {
+  font-size: 15px;
+}
+
+.section {
+  padding: 25px 20px;
+}
+
+.section h2 {
+  margin-bottom: 12px;
+}
+
+.info {
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+  line-height: 1.6;
+}
+
+.nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 5px;
+  box-shadow: 0 -3px 15px rgba(0,0,0,.08);
+}
+
+.nav button {
+  border: none;
+  background: none;
+  font-size: 12px;
+  color: #555;
+}
+
+.nav span {
+  display: block;
+  font-size: 21px;
+  margin-bottom: 3px;
+}
+
+.content {
+  padding-bottom: 90px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="content">
+
+  <div class="header">
+    <h1>Prime Trade Networks</h1>
+    <p>Welcome to your investment dashboard</p>
+  </div>
+
+  <div class="balance">
+    <small>Portfolio Balance</small>
+    <h2>$0.00</h2>
+  </div>
+
+  <div class="grid">
+
+    <div class="card" onclick="showMessage('Deposit')">
+      <div class="icon">💰</div>
+      <h3>Deposit</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Withdraw')">
+      <div class="icon">💸</div>
+      <h3>Withdraw</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Investments')">
+      <div class="icon">📈</div>
+      <h3>Investments</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Referral')">
+      <div class="icon">👥</div>
+      <h3>Referral</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Transactions')">
+      <div class="icon">📜</div>
+      <h3>Transactions</h3>
+    </div>
+
+    <div class="card" onclick="showMessage('Profile')">
+      <div class="icon">👤</div>
+      <h3>Profile</h3>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <h2>About Prime Trade Networks</h2>
+
+    <div class="info">
+      Manage your portfolio, view investment information,
+      track transactions and manage your account from one place.
+    </div>
+  </div>
+
+</div>
+
+<div class="nav">
+  <button onclick="showMessage('Home')">
+    <span>🏠</span>Home
+  </button>
+
+  <button onclick="showMessage('Investments')">
+    <span>📈</span>Invest
+  </button>
+
+  <button onclick="showMessage('Referral')">
+    <span>👥</span>Referral
+  </button>
+
+  <button onclick="showMessage('Profile')">
+    <span>👤</span>Profile
+  </button>
+</div>
+
+<script>
+function showMessage(section) {
+  alert(section + " section selected.");
+}
+</script>
+
+</body>
+  </html>
